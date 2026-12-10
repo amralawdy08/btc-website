@@ -1,0 +1,640 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BTC Behind The Content</title>
+<meta name="claude:search" content="موقع وكالة تسويق ومحتوى إبداعي باللغة العربية، بهوية خضراء داكنة وإضاءة سينمائية. فيه الخدمات وطريقة الشغل ومعرض أعمال للعملاء بفلاتر وفيديوهات ونافذة عرض، والباقات وزرار تواصل على واتساب. Agency landing page, dark green creative studio website.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+Bhaijaan+2:wght@600;800&family=IBM+Plex+Sans+Arabic:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: a confident agency poster, cinematic and quiet
+   IDEA a dark studio stage: the brand stands under one spotlight, the work steps into the light
+   PICTURE the spotlit BTC logotype photo, large, with the headline in its dark corner
+   COLOUR deep forest ground, cream ink, leaf green accent from the logo box, a drop of signal red
+   TYPE Baloo Bhaijaan 2 heavy (the rounded poster lettering of the posts) + IBM Plex Sans Arabic
+   LAYOUT laptop: text right, spotlight picture left filling the height; phone: title, picture, buttons */
+:root{color-scheme:dark;--bg:#0b1f15;--bg2:#10291c;--card:#143222;--line:#24503a;--ink:#f3eee2;--soft:#b9c4b6;--leaf:#7cc443;--leaf2:#5ea12c;--red:#d2392f}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.75 "IBM Plex Sans Arabic",Tahoma,sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:"Baloo Bhaijaan 2","IBM Plex Sans Arabic",sans-serif;font-weight:800;line-height:1.1;margin:0;text-wrap:balance}
+h2{font-size:clamp(32px,4.4vw,50px);margin-bottom:14px}
+h3{font-size:22px;margin-bottom:6px}
+p{margin:0}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding-block:clamp(56px,8vw,110px);padding-inline:max(5vw,16px)}
+.lead{color:var(--soft);max-width:60ch}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 28px;border-radius:999px;font-weight:700;font-size:16px;text-decoration:none;border:2px solid transparent;transition:transform .2s,background .2s,border-color .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid var(--leaf);outline-offset:3px}
+.btn.main{background:var(--leaf);color:#0b1f15}
+.btn.main:hover{background:#92d65a}
+.btn.ghost{border-color:var(--line);color:var(--ink)}
+.btn.ghost:hover{border-color:var(--leaf)}
+/* nav */
+nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:24px;min-height:68px;padding-inline:max(5vw,16px);max-width:none}
+.logo{font-family:"Baloo Bhaijaan 2",sans-serif;font-weight:800;font-size:28px;letter-spacing:.02em;text-decoration:none;direction:ltr}
+.logo b{color:var(--leaf)}
+.links{display:flex;gap:22px;margin-inline-start:auto;font-size:15px}
+.links a{text-decoration:none;color:var(--soft)}
+.links a:hover{color:var(--ink)}
+nav .btn{min-height:42px;padding:0 20px;font-size:15px}
+/* hero */
+.hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:center}
+.hero h1{font-size:clamp(44px,6.4vw,84px);margin:10px 0 18px}
+.hero h1 span{display:block;color:var(--soft);font-size:.5em;font-weight:600;margin-top:10px}
+.hero .lead{font-size:18px;margin-bottom:30px}
+.acts{display:flex;flex-wrap:wrap;gap:12px}
+.tagline{font-family:"Baloo Bhaijaan 2",sans-serif;font-weight:600;color:var(--leaf);font-size:20px;direction:ltr;text-align:right}
+.stage{position:relative;border-radius:28px;overflow:hidden;aspect-ratio:4/5;max-height:640px;width:100%;box-shadow:0 30px 60px -30px #000}
+.stage img{width:100%;height:100%;object-fit:cover}
+.stage::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,var(--bg) 0,transparent 35%)}
+.stage figcaption{position:absolute;inset-inline:22px;bottom:18px;z-index:1;color:var(--soft);font-size:14px}
+/* clients */
+.clients{border-block:1px solid var(--line);background:var(--bg2);padding:22px max(5vw,16px)}
+.clients .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:14px 40px}
+.clients small{color:var(--soft);font-size:14px}
+.clients strong{font-family:"Baloo Bhaijaan 2",sans-serif;font-size:21px;font-weight:600;color:var(--ink);opacity:.85}
+/* about */
+.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,80px);align-items:center}
+.about img{border-radius:24px;aspect-ratio:1/1;object-fit:cover;width:100%}
+.quote{font-family:"Baloo Bhaijaan 2",sans-serif;font-size:clamp(26px,3vw,36px);font-weight:800;line-height:1.25;margin:22px 0;padding-inline-start:20px;border-inline-start:4px solid var(--red)}
+.values{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:26px}
+.values div{background:var(--card);border-radius:16px;padding:16px}
+.values b{display:block;color:var(--leaf);font-size:18px}
+.values span{color:var(--soft);font-size:14px;line-height:1.6;display:block}
+/* services */
+.svc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:36px}
+.svc article{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:26px;transition:border-color .2s,transform .2s}
+.svc article:hover{border-color:var(--leaf);transform:translateY(-3px)}
+.svc svg{width:44px;height:44px;margin-bottom:16px;stroke:var(--leaf);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.svc p{color:var(--soft);font-size:15.5px}
+.svc .en{display:block;color:var(--soft);font-size:13px;direction:ltr;text-align:right;margin-bottom:8px;opacity:.8}
+/* process */
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:40px;counter-reset:s}
+.steps li{list-style:none;position:relative;padding:0 0 0 22px}
+.steps li::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:52px;height:52px;border-radius:50%;background:var(--leaf);color:#0b1f15;font:800 24px "Baloo Bhaijaan 2",sans-serif;margin-bottom:18px;position:relative;z-index:1}
+.steps li::after{content:"";position:absolute;top:26px;right:52px;left:0;height:2px;background:var(--line)}
+.steps li:last-child::after{display:none}
+.steps p{color:var(--soft);font-size:15.5px}
+.steps{padding:0}
+/* work */
+.workhead{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:16px}
+.arrows{display:flex;gap:10px}
+.arrows button{width:48px;height:48px;border-radius:50%;border:2px solid var(--line);background:transparent;color:var(--ink);font-size:22px;cursor:pointer}
+.arrows button:hover{border-color:var(--leaf)}
+.reel{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:32px 0 14px;scrollbar-width:thin;scrollbar-color:var(--line) transparent}
+.reel figure{flex:0 0 clamp(240px,28vw,330px);margin:0;scroll-snap-align:start}
+.reel img{border-radius:18px;aspect-ratio:3/4;object-fit:cover;width:100%;background:var(--card)}
+.reel figcaption{margin-top:10px;font-size:15px;color:var(--soft)}
+.reel figcaption b{color:var(--ink);display:block;font-size:16px}
+.brand{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:start}
+.deliv{list-style:none;padding:0;margin:26px 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.deliv li{background:var(--card);border-radius:14px;padding:14px 16px;border-inline-start:3px solid var(--leaf)}
+.deliv b{display:block;font-size:16px}
+.deliv span{display:block;color:var(--soft);font-size:14px;line-height:1.55}
+.bsteps{display:flex;flex-wrap:wrap;gap:8px;padding:0;margin:0 0 26px;list-style:none;counter-reset:b}
+.bsteps li{counter-increment:b;font-size:15px;padding:6px 14px 6px 14px;border:1px solid var(--line);border-radius:999px}
+.bsteps li::before{content:counter(b) ". ";color:var(--leaf);font-weight:700}
+.mosaic{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;position:sticky;top:90px}
+.mosaic img{width:100%;height:100%;aspect-ratio:1/1;object-fit:cover;border-radius:16px;background:#fff}
+.mosaic .wide{grid-column:1/-1;aspect-ratio:16/9}
+@media(max-width:800px){.brand{grid-template-columns:minmax(0,1fr)}.mosaic{position:static}}
+@media(max-width:480px){.deliv{grid-template-columns:minmax(0,1fr)}}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips button{min-height:44px;padding:0 18px;border-radius:999px;border:1.5px solid var(--line);background:transparent;color:var(--ink);font:500 15px "IBM Plex Sans Arabic",sans-serif;cursor:pointer}
+.chips button[aria-pressed=true]{background:var(--leaf);border-color:var(--leaf);color:#0b1f15;font-weight:700}
+.grid{columns:3 280px;column-gap:16px;margin-top:32px}
+.card{break-inside:avoid;margin:0 0 16px;display:block;width:100%;padding:0;border:0;background:var(--card);border-radius:18px;overflow:hidden;color:inherit;text-align:start;cursor:pointer;font:inherit;position:relative;transition:transform .35s,box-shadow .35s}
+.card:hover{transform:translateY(-6px);box-shadow:0 24px 40px -24px #000}
+.card .m{position:relative;background:#06120c}
+.card img,.card video{width:100%;display:block}
+.card video{position:absolute;inset:0;height:100%;object-fit:cover;opacity:0;transition:opacity .3s}
+.card.playing video{opacity:1}
+.card .play{position:absolute;inset-inline-end:12px;top:12px;width:42px;height:42px;border-radius:50%;background:rgba(11,31,21,.75);display:grid;place-items:center}
+.card .play::after{content:"";border-style:solid;border-width:8px 0 8px 13px;border-color:transparent transparent transparent var(--ink);margin-inline-start:3px}
+.card .t{padding:14px 16px 16px}
+.card .t small{color:var(--leaf);font-size:13px;font-weight:700;display:block}
+.card .t b{font-size:17px;display:block;line-height:1.4}
+.card .t span{color:var(--soft);font-size:14px}
+.card[hidden]{display:none}
+dialog#lb{width:min(1000px,94vw);max-height:92vh;padding:0;border:1px solid var(--line);border-radius:22px;background:var(--bg2);color:var(--ink);overflow:auto}
+dialog#lb::backdrop{background:rgba(3,10,6,.82);backdrop-filter:blur(6px)}
+dialog#lb[open]{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr)}
+.lbm{background:#06120c;display:grid;place-items:center;min-height:300px}
+.lbm img,.lbm video{max-height:88vh;width:100%;object-fit:contain}
+.lbt{padding:28px}
+.lbt .cl{color:var(--leaf);font-weight:700}
+.lbt p{color:var(--soft);margin-top:8px}
+.lbt .stat{color:var(--ink);font-family:"Baloo Bhaijaan 2",sans-serif;font-size:24px;font-weight:800}
+.lbt .stat:empty{display:none}
+.tags{list-style:none;padding:0;margin:16px 0 0;display:flex;flex-wrap:wrap;gap:6px}
+.tags li{font-size:13px;border:1px solid var(--line);border-radius:999px;padding:3px 12px}
+.x{position:absolute;top:10px;inset-inline-start:10px;z-index:2;width:44px;height:44px;border-radius:50%;border:0;background:rgba(11,31,21,.8);color:var(--ink);font-size:26px;cursor:pointer}
+@media(max-width:700px){dialog#lb[open]{grid-template-columns:minmax(0,1fr)}.lbm img,.lbm video{max-height:60vh}}
+/* why */
+.why{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:36px}
+.why div{padding:26px;border-radius:20px;background:var(--card)}
+.why p{color:var(--soft);font-size:15.5px}
+/* packages */
+.pk{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:36px;align-items:stretch}
+.pk article{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:22px;padding:28px;background:var(--bg)}
+.pk article.hot{background:var(--leaf);color:#0b1f15;border-color:var(--leaf)}
+.pk .tag{font-size:14px;font-weight:700;color:var(--leaf);margin-bottom:6px}
+.pk .hot .tag{color:#0b1f15}
+.pk .for{color:var(--soft);font-size:15px;margin-bottom:18px}
+.pk .hot .for{color:#173a24}
+.pk ul{margin:0 0 24px;padding:0;list-style:none;display:grid;gap:9px;font-size:15.5px}
+.pk li{padding-inline-start:26px;position:relative}
+.pk li::before{content:"";position:absolute;inset-inline-start:0;top:.6em;width:14px;height:8px;border:solid currentColor;border-width:0 0 2.5px 2.5px;transform:rotate(-45deg);color:var(--leaf)}
+.pk .hot li::before{color:#0b1f15}
+.pk .btn{margin-top:auto}
+.pk .hot .btn{background:#0b1f15;color:var(--ink)}
+.pknote{margin-top:18px;color:var(--soft);font-size:15px}
+/* cta */
+.cta{background:var(--leaf);color:#0b1f15;text-align:start}
+.cta .wrap{display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between}
+.cta p{font-size:18px;max-width:52ch}
+.cta .btn{background:#0b1f15;color:var(--ink)}
+/* footer */
+footer{background:#07150e;padding:48px max(5vw,16px) 28px}
+footer .wrap{display:grid;grid-template-columns:minmax(0,1.6fr) repeat(2,minmax(0,1fr));gap:32px}
+footer h4{margin:0 0 12px;font-size:15px;color:var(--leaf)}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:8px;font-size:15px;color:var(--soft)}
+footer ul a{text-decoration:none}
+footer ul a:hover{color:var(--ink)}
+.copy{max-width:1240px;margin:36px auto 0;padding-top:20px;border-top:1px solid var(--line);color:var(--soft);font-size:13px;display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+@media(max-width:900px){
+ .links{display:none}
+ nav .btn{margin-inline-start:auto}
+ .svc,.pk{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+ .steps{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:32px}
+ .steps li:nth-child(2)::after{display:none}
+}
+@media(max-width:640px){
+ .hero,.about{grid-template-columns:minmax(0,1fr)}
+ .stage{aspect-ratio:4/3.4}
+ .svc,.pk,.why,.values{grid-template-columns:minmax(0,1fr)}
+ .steps{grid-template-columns:minmax(0,1fr)}
+ .steps li::after{display:none}
+ footer .wrap{grid-template-columns:minmax(0,1fr)}
+ .acts .btn{flex:1 1 auto}
+}
+/* motion + 3D */
+header.band{position:relative;overflow:hidden;isolation:isolate}
+#scene{position:absolute;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
+header.band::before{content:"";position:absolute;z-index:-1;top:-30%;left:20%;width:60%;height:160%;background:conic-gradient(from 180deg at 50% 0,transparent 160deg,rgba(220,255,190,.10) 175deg,rgba(220,255,190,.16) 180deg,rgba(220,255,190,.10) 185deg,transparent 200deg);transform-origin:50% 0;animation:beam 9s ease-in-out infinite alternate;pointer-events:none}
+@keyframes beam{from{transform:rotate(-14deg)}to{transform:rotate(14deg)}}
+.stage{transform-style:preserve-3d;transition:transform .25s ease-out;will-change:transform}
+.stage video{width:100%;height:100%;object-fit:cover;display:block}
+.hero h1,.hero .tagline,.hero .lead,.hero .acts{animation:rise .9s cubic-bezier(.2,.7,.2,1) both}
+.hero .tagline{animation-delay:.05s}.hero h1{animation-delay:.15s}.hero .lead{animation-delay:.3s}.hero .acts{animation-delay:.45s}
+.stage{animation:pop 1.1s .2s cubic-bezier(.2,.7,.2,1) both}
+@keyframes rise{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
+@keyframes pop{from{opacity:0;transform:perspective(900px) rotateY(-18deg) scale(.92)}to{opacity:1;transform:none}}
+.clients .wrap{flex-wrap:nowrap;overflow:hidden;mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}
+.track{display:flex;gap:56px;flex:none;animation:slide 26s linear infinite}
+.track strong{white-space:nowrap}
+@keyframes slide{to{transform:translateX(50%)}}
+.js .rv{opacity:0;transform:translateY(40px) rotateX(8deg);transition:opacity .8s,transform .8s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0s)}
+.js .rv.in{opacity:1;transform:none}
+.svc{perspective:1000px}
+.svc article{transform-style:preserve-3d;will-change:transform}
+.svc article svg{transform:translateZ(30px)}
+.svc article:hover svg path,.svc article:hover svg rect,.svc article:hover svg circle{animation:draw 1s ease both}
+@keyframes draw{from{stroke-dasharray:120;stroke-dashoffset:120}to{stroke-dasharray:120;stroke-dashoffset:0}}
+.js .steps li::after{transform:scaleX(0);transform-origin:right;transition:transform 1.2s .3s ease}
+.js .steps.in li::after{transform:scaleX(1)}
+.js .steps li::before{transform:scale(.4);opacity:0;transition:transform .6s cubic-bezier(.3,1.6,.5,1),opacity .4s;transition-delay:calc(var(--i)*.25s)}
+.js .steps.in li::before{transform:none;opacity:1}
+.reel figure{transition:transform .4s}
+.reel figure:hover{transform:translateY(-8px) rotate(-1deg)}
+.cta{position:relative;overflow:hidden;isolation:isolate}
+.cta video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;opacity:.35;mix-blend-mode:multiply}
+.cta::after{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(circle at 15% 50%,rgba(255,255,255,.35),transparent 55%);animation:pulse 4s ease-in-out infinite alternate}
+@keyframes pulse{from{opacity:.4}to{opacity:1}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}.js .rv{opacity:1;transform:none}.js .steps li::after,.js .steps li::before{transform:none;opacity:1}}
+</style>
+</head>
+<body>
+
+<nav aria-label="القائمة الرئيسية">
+ <div class="wrap">
+  <a class="logo" href="#top">B<b>T</b>C</a>
+  <div class="links">
+   <a href="#about">مين إحنا</a>
+   <a href="#services">خدماتنا</a>
+   <a href="#branding">البراندنج</a>
+   <a href="#work">أعمالنا</a>
+   <a href="#packages">الباقات</a>
+  </div>
+  <a class="btn main js-wa" href="#contact">كلّمنا</a>
+ </div>
+</nav>
+
+<header class="band" id="top">
+ <canvas id="scene" aria-hidden="true"></canvas>
+ <div class="wrap hero">
+  <div>
+   <p class="tagline">Behind The Content</p>
+   <h1>المحتوى من غير استراتيجية مجرد ضوضاء<span>وإحنا الاستراتيجية اللي ورا المحتوى.</span></h1>
+   <p class="lead">BTC وكالة محتوى وتسويق في الزقازيق. بنبني لبيزنسك خطة واضحة، ومحتوى بيوقّف السكرول، وإعلانات مبنية على أرقام. وبنستخدم الذكاء الاصطناعي في كل مرحلة عشان نوصلك أسرع وبجودة أعلى.</p>
+   <div class="acts">
+    <a class="btn main js-wa" href="#contact">ابعتلنا على واتساب</a>
+    <a class="btn ghost" href="#work">شوف أعمالنا</a>
+   </div>
+  </div>
+  <figure class="stage" style="margin:0">
+   <video id="heroVid" src="img/logo-anim.mp4" poster="img/hero.jpg" autoplay muted loop playsinline aria-label="أنيميشن لوجو BTC"></video>
+  </figure>
+ </div>
+</header>
+
+<section class="clients" aria-label="عملاؤنا">
+ <div class="wrap">
+  <small style="flex:none">اشتغلنا مع</small>
+  <div class="track" id="track"><strong>Let's Play Academy</strong><strong>فخر العطور</strong><strong>كافيه زاهر</strong><strong>مطعم زاهر</strong><strong>Organic Honey House</strong><strong>NEHEBKAU</strong><strong>Egypt Sat Telecom</strong><strong>Innovate Egypt</strong><strong>أسام للخدمات المالية</strong><strong>حرز الله</strong><strong>O West</strong><strong>سول لطب الأسنان</strong><strong>Kemet</strong><strong>ترياق</strong><strong>Z Interiors</strong><strong>Let's Play Academy</strong><strong>فخر العطور</strong><strong>كافيه زاهر</strong><strong>مطعم زاهر</strong><strong>Organic Honey House</strong><strong>NEHEBKAU</strong><strong>Egypt Sat Telecom</strong><strong>Innovate Egypt</strong><strong>أسام للخدمات المالية</strong><strong>حرز الله</strong><strong>O West</strong><strong>سول لطب الأسنان</strong><strong>Kemet</strong><strong>ترياق</strong><strong>Z Interiors</strong></div>
+ </div>
+</section>
+
+<section class="band" id="about">
+ <div class="wrap about">
+  <div>
+   <h2>مش بنعمل بوستات. بنبني نظام تسويق.</h2>
+   <p class="lead">ورا كل بوست ناجح وكل حملة بتجيب نتيجة قرار ذكي وفكرة واضحة. BTC شريك نمو بيبدأ من فهم البيزنس والجمهور، وبعدها يحوّل ده لمحتوى الناس بتفتكره، ولمبيعات تقدر تقيسها.</p>
+   <p class="quote">جمهورك بيحكم على بيزنسك قبل ما يقرا كلمة واحدة.</p>
+   <div class="values">
+    <div><b>استراتيجي</b><span>كل كلمة ليها هدف، وكل قرار بيبدأ بسؤال: الهدف إيه؟</span></div>
+    <div><b>مبدع</b><span>الفكرة الحلوة بتوصل أكتر من الميزانية الكبيرة.</span></div>
+    <div><b>فاخر</b><span>بنقدّم قيمة بثقة، وشكلك قدام الناس هو سلاحك.</span></div>
+   </div>
+  </div>
+  <img src="img/box.jpg" alt="علبة فاخرة عليها لوجو BTC باللون الأخضر وطالع منها نور" width="900" height="1205" loading="lazy">
+ </div>
+</section>
+
+<section class="band" id="services" style="background:var(--bg2)">
+ <div class="wrap">
+  <h2>كل اللي بيزنسك محتاجه عشان يكبر</h2>
+  <p class="lead">من الاستراتيجية للتنفيذ للقياس، كل حاجة تحت سقف واحد.</p>
+  <div class="svc">
+   <article>
+    <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 40V22M18 40V14M28 40V26M38 40V8"/><path d="M6 40h36"/></svg>
+    <span class="en">Strategy Consulting</span>
+    <h3>الاستراتيجية</h3>
+    <p>تحليل للسوق والمنافسين، وخطة تسويق بأهداف واضحة تقدر تقيسها.</p>
+   </article>
+   <article>
+    <svg viewBox="0 0 48 48" aria-hidden="true"><rect x="12" y="4" width="24" height="40" rx="5"/><path d="M20 38h8M18 14h12M18 20h12M18 26h7"/></svg>
+    <span class="en">Social Media Management</span>
+    <h3>إدارة السوشيال ميديا</h3>
+    <p>إدارة كاملة لصفحاتك: خطة محتوى، ونشر منتظم، ورد على الجمهور، وتقارير.</p>
+   </article>
+   <article>
+    <svg viewBox="0 0 48 48" aria-hidden="true"><rect x="4" y="16" width="40" height="26" rx="3"/><path d="M4 16l6-10h8l-6 10M18 6h8l-6 10M26 6h8l-6 10M34 6h10v10"/><path d="M21 24v11l9-5.5z"/></svg>
+    <span class="en">Content Production</span>
+    <h3>إنتاج المحتوى</h3>
+    <p>ريلز وكاروسيل وتصاميم وموشن جرافيك بتحكي قصتك وبتوقّف السكرول.</p>
+   </article>
+   <article>
+    <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 20v8h6l14 9V11l-14 9z"/><path d="M34 18a8 8 0 0 1 0 12M38 13a14 14 0 0 1 0 22"/></svg>
+    <span class="en">Meta Ads</span>
+    <h3>إعلانات ميتا</h3>
+    <p>حملات على فيسبوك وإنستجرام باستهداف دقيق، واختبارات A/B، وتقارير شفافة.</p>
+   </article>
+   <article>
+    <svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="18"/><circle cx="17" cy="18" r="3"/><circle cx="29" cy="15" r="3"/><circle cx="33" cy="26" r="3"/><path d="M24 42c-4 0-5-5-2-7s0-6-4-5"/></svg>
+    <span class="en">Brand Identity</span>
+    <h3>الهوية البصرية</h3>
+    <p>لوجو وألوان وخطوط وأسلوب كلام، يخلّوا البراند بتاعك يتعرف من أول نظرة.</p>
+   </article>
+   <article>
+    <svg viewBox="0 0 48 48" aria-hidden="true"><rect x="10" y="10" width="28" height="28" rx="6"/><path d="M18 4v6M30 4v6M18 38v6M30 38v6M4 18h6M4 30h6M38 18h6M38 30h6"/><path d="M18 30l4-12h4l4 12M20 26h8"/></svg>
+    <span class="en">AI-Powered Content</span>
+    <h3>محتوى بالذكاء الاصطناعي</h3>
+    <p>صور وفيديوهات وإعلانات بتتعمل بالذكاء الاصطناعي، بجودة سينمائية ووقت أقل.</p>
+   </article>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="branding">
+ <div class="wrap brand">
+  <div>
+   <h2>البراندنج والهوية البصرية</h2>
+   <p class="lead">بنبني البراند من الأساس: نفهم إنت مين وبتكلم مين، ونطلع بهوية شكلها وصوتها واحد في كل مكان، من اللوجو لحد كوباية القهوة والبوست.</p>
+   <ul class="deliv">
+    <li><b>استراتيجية البراند</b><span>شخصية البراند، ومكانه في السوق، والرسالة الأساسية</span></li>
+    <li><b>التسمية والتاجلاين</b><span>اسم يتحفظ، وجملة بتلخص الوعد</span></li>
+    <li><b>تصميم اللوجو</b><span>لوجو أساسي، وعلامة مختصرة، ونسخ لكل خلفية</span></li>
+    <li><b>الألوان والخطوط</b><span>نظام ألوان وخطوط عربي وإنجليزي</span></li>
+    <li><b>صوت البراند</b><span>إزاي البراند يتكلم، وإيه اللي ميقولوش</span></li>
+    <li><b>دليل الهوية (Brand Book)</b><span>كل القواعد في ملف واحد لأي حد هيشتغل على البراند</span></li>
+    <li><b>التغليف والمطبوعات</b><span>كروت، وروشتات، وعلب، ولافتات</span></li>
+    <li><b>قوالب السوشيال</b><span>تصاميم جاهزة للبوستات والستوري والكاروسيل</span></li>
+   </ul>
+   <ol class="bsteps"><li>نكتشف</li><li>نخطط ونسمّي</li><li>نصمم</li><li>نسلّمك دليل الهوية</li></ol>
+   <a class="btn main js-wa" data-msg="عايز أعمل هوية بصرية لبراندي" href="#contact">ابدأ هوية براندك</a>
+  </div>
+  <div class="mosaic">
+   <img class="wide" src="img/work/sol.jpg" alt="لوجو سول لطب الأسنان بخط عربي على خلفية وردي فاتح" loading="lazy">
+   <img src="img/work/sol-rx.jpg" alt="روشتة طبية بهوية سول" loading="lazy">
+   <img src="img/work/nehebkau.jpg" alt="هوية NEHEBKAU لإكسسوارات الموتوسيكلات" loading="lazy">
+   <img src="img/work/honey.jpg" alt="هوية وتغليف Organic Honey House" loading="lazy">
+   <img src="img/work/kemet-logo.jpg" alt="لوجو كيميت" loading="lazy">
+  </div>
+ </div>
+</section>
+
+<section class="band" id="process">
+ <div class="wrap">
+  <h2>بنشتغل إزاي</h2>
+  <p class="lead">أربع خطوات واضحة، من أول ما تبعتلنا البريف لحد النتيجة.</p>
+  <ol class="steps">
+   <li><h3>نفهمك</h3><p>نتعرف على البيزنس والجمهور والمنافسين. البريف هو الأساس.</p></li>
+   <li><h3>نخطط</h3><p>نحدد مكانك في السوق، ومحاور المحتوى، والأرقام اللي هنقيس بيها.</p></li>
+   <li><h3>ننفّذ</h3><p>محتوى وتصميم وإعلانات بأعلى جودة، وكل حاجة على الخطة.</p></li>
+   <li><h3>نحسّن</h3><p>نقيس ونحلل ونعدّل، عشان كل شهر يبقى أحسن من اللي قبله.</p></li>
+  </ol>
+ </div>
+</section>
+
+<section class="band" id="work" style="background:var(--bg2)">
+ <div class="wrap">
+  <div class="workhead">
+   <div>
+    <h2>شغلنا مع عملائنا</h2>
+    <p class="lead">براندات في مصر والأردن والخليج، من الأكل والعطور للاتصالات والخدمات المالية. دوس على أي شغل عشان تشوفه أكبر، والفيديوهات بصوت.</p>
+   </div>
+   <div class="chips" role="group" aria-label="تصنيف الأعمال">
+    <button type="button" data-f="all" aria-pressed="true">الكل</button>
+    <button type="button" data-f="video" aria-pressed="false">فيديو وموشن</button>
+    <button type="button" data-f="social" aria-pressed="false">سوشيال ميديا</button>
+    <button type="button" data-f="brand" aria-pressed="false">هوية وبراندنج</button>
+   </div>
+  </div>
+  <div class="grid" id="grid"></div>
+  <dialog id="lb" aria-label="تفاصيل الشغل">
+   <button type="button" class="x" id="lbClose" aria-label="إغلاق">×</button>
+   <div class="lbm" id="lbMedia"></div>
+   <div class="lbt"><p class="cl" id="lbClient"></p><h3 id="lbTitle"></h3><p id="lbText"></p><p class="stat" id="lbStat"></p><ul class="tags" id="lbTags"></ul></div>
+  </dialog>
+ </div>
+</section>
+
+<section class="band" id="why">
+ <div class="wrap">
+  <h2>ليه BTC؟</h2>
+  <div class="why">
+   <div><h3>الذكاء الاصطناعي في كل خطوة</h3><p>من الاستراتيجية للتنفيذ للتحليل. ده بيوفّر وقت وفلوس، وبيرفع الجودة.</p></div>
+   <div><h3>بنبيع نتايج</h3><p>مش مجرد «تواجد على السوشيال». بنحدد من أول يوم الأرقام اللي هنتحاسب عليها: عملاء ومبيعات وعائد واضح.</p></div>
+   <div><h3>سرعة ومرونة</h3><p>قرارات أسرع وتواصل مباشر، من غير روتين ولا تأخير.</p></div>
+   <div><h3>خبرة في مصر والخليج</h3><p>عندنا عملاء في مصر وقطر، وفاهمين الجمهور المحلي والعربي.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="packages" style="background:var(--bg2)">
+ <div class="wrap">
+  <h2>اختار الباقة اللي تناسبك</h2>
+  <p class="lead">كل باقة بتتظبط على حجم بيزنسك وأهدافك. ابعتلنا وهنرجعلك بعرض سعر مفصّل.</p>
+  <div class="pk">
+   <article>
+    <div class="tag">الأساسية</div>
+    <p class="for">للبيزنس اللي لسه بيبدأ على السوشيال</p>
+    <ul><li>8 بوستات في الشهر</li><li>4 ريلز</li><li>إدارة الصفحات</li><li>حملة إعلانية واحدة</li><li>خطة محتوى</li><li>تقرير أداء شهري</li></ul>
+    <a class="btn ghost js-wa" data-msg="عايز عرض سعر للباقة الأساسية" href="#contact">اطلب عرض سعر</a>
+   </article>
+   <article class="hot">
+    <div class="tag">الأكثر طلبًا: باقة النمو</div>
+    <p class="for">للبيزنس اللي عايز يكبر بسرعة</p>
+    <ul><li>12 بوست في الشهر</li><li>6 ريلز احترافية</li><li>4 ستوريز في الأسبوع</li><li>إدارة كاملة للصفحات</li><li>حملتين إعلانيتين واختبارات A/B</li><li>تقويم محتوى كامل وتقرير مفصّل</li></ul>
+    <a class="btn js-wa" data-msg="عايز عرض سعر لباقة النمو" href="#contact">اطلب عرض سعر</a>
+   </article>
+   <article>
+    <div class="tag">المتكاملة</div>
+    <p class="for">للبراند اللي عايز شريك تسويق كامل</p>
+    <ul><li>محتوى يومي، 16 بوست أو أكتر</li><li>8 ريلز احترافية</li><li>ستوريز يومية</li><li>استراتيجية مسار العميل كاملة</li><li>تقارير أسبوعية</li><li>جلسة مراجعة شهرية</li></ul>
+    <a class="btn ghost js-wa" data-msg="عايز عرض سعر للباقة المتكاملة" href="#contact">اطلب عرض سعر</a>
+   </article>
+  </div>
+  <p class="pknote">محتاج حاجة مش موجودة هنا؟ بنعمل باقات مخصوصة كمان.</p>
+ </div>
+</section>
+
+<section class="band cta" id="contact">
+ <video src="img/glow.mp4" autoplay muted loop playsinline aria-hidden="true"></video>
+ <div class="wrap">
+  <div>
+   <h2>جاهز تبني بيزنس الناس تفتكره؟</h2>
+   <p>ابعتلنا نبذة عن بيزنسك، ونرجعلك بخطة مبدئية في خلال 24 ساعة.</p>
+  </div>
+  <a class="btn js-wa" href="#contact">ابعتلنا على واتساب</a>
+ </div>
+</section>
+
+<footer>
+ <div class="wrap">
+  <div>
+   <a class="logo" href="#top">B<b>T</b>C</a>
+   <p style="color:var(--soft);font-size:15px;margin-top:8px;max-width:40ch">Behind The Content. وكالة محتوى وتسويق بتبني محتوى مبني على استراتيجية وبيجيب نتايج حقيقية.</p>
+  </div>
+  <div>
+   <h4>روابط</h4>
+   <ul><li><a href="#services">خدماتنا</a></li><li><a href="#work">أعمالنا</a></li><li><a href="#packages">الباقات</a></li><li><a href="#contact">تواصل معانا</a></li></ul>
+  </div>
+  <div>
+   <h4>تواصل</h4>
+   <ul><li><a class="js-wa" href="https://wa.me/201156733862" target="_blank" rel="noopener">واتساب 01156733862</a></li><li><a href="https://www.instagram.com/btc.eg" target="_blank" rel="noopener">إنستجرام @btc.eg</a></li><li><a href="https://www.facebook.com/share/1KrUKKiF5P/" target="_blank" rel="noopener">فيسبوك</a></li><li>الزقازيق، الشرقية، مصر</li></ul>
+  </div>
+ </div>
+ <div class="copy"><span>© 2026 BTC، Behind The Content</span><span>الزقازيق، الشرقية</span></div>
+</footer>
+
+<script>
+{
+ const WHATSAPP = '201156733862';
+ for (const a of document.querySelectorAll('.js-wa')) {
+  const msg = a.dataset.msg || 'أهلًا، عايز أعرف أكتر عن خدمات BTC';
+  a.href = 'https://wa.me/' + WHATSAPP + '?text=' + encodeURIComponent(msg);
+  a.target = '_blank'; a.rel = 'noopener';
+ }
+ /* portfolio: cat = video | social | brand */
+ const W = 'img/work/';
+ const works = [
+  { id:'letsplay', cat:'social', client:"Let's Play Academy · الأردن", title:'حملات سوشيال لأكاديمية ومنصة كرة قدم', img:'letsplay.jpg',
+    text:'منصة لحجز الماتشات وأكاديمية للأطفال من 6 لـ 16 سنة. ركّزنا على إطلاق التطبيق، وتسهيل حجز الماتشات، وحملات المواسم زي العيد وعيد استقلال الأردن.',
+    stat:'104,518 مشاهدة في 30 يوم', tags:['استراتيجية','إدارة سوشيال','محتوى بالذكاء الاصطناعي','إعلانات'] },
+  { id:'lp-montage', cat:'video', client:"Let's Play Academy", title:'مونتاج 30 ثانية', video:'lp-montage', text:'فيديو مونتاج للأكاديمية بإيقاع ماتش حقيقي.', tags:['مونتاج','فيديو'] },
+  { id:'fakhr', cat:'brand', client:'فخر العطور', title:'هوية وتصوير منتجات لبراند عطور فاخر', img:'fakhr.jpg',
+    text:'تجربة عطرية بلمسة عربية فاخرة. اشتغلنا على هوية بصرية فخمة، وتصوير منتجات، ومحتوى بيحكي قصة كل عطر.', tags:['استراتيجية البراند','تصوير منتجات','سوشيال','إعلانات'] },
+  { id:'boost', cat:'video', client:'Boost', title:'ريل موشن جرافيك', video:'boost', text:'ريل إعلاني معمول بنسختين: موشن جرافيك ونسخة تصوير.', tags:['موشن جرافيك','ريلز'] },
+  { id:'zaher-cafe', cat:'brand', client:'كافيه زاهر', title:'شخصية «الغزالة» ومحتوى للكافيه', img:'zaher-cafe.jpg',
+    text:'بنينا شخصية الغزالة كوش للبراند، ومحتوى بيبيع تجربة المكان مش بس المشاريب، فبقى أسهل الجمهور يفتكر البراند.',
+    stat:'20,965 مشاهدة في 30 يوم', tags:['شخصية براند','تصوير أكل ومشروبات','ريلز','إعلانات'] },
+  { id:'owest', cat:'video', client:'O West', title:'فيديو عقاري', video:'owest', text:'فيديو تسويقي لمشروع عقاري.', tags:['فيديو','عقارات'] },
+  { id:'nehebkau', cat:'brand', client:'NEHEBKAU', title:'براند وحملة إطلاق لإكسسوارات موتوسيكلات', img:'nehebkau.jpg',
+    text:'إضاءة خلفية ذكية للموتوسيكلات كانت من غير اسم ولا قصة. بنينا لها اسم وهوية مستوحاة من الأسطورة المصرية القديمة، وحملة إطلاق كاملة.', tags:['تسمية','هوية بصرية','حملة إطلاق'] },
+  { id:'cpa', cat:'video', client:'محتوى تعليمي', title:'Break-even CPA', video:'cpa', text:'ريل تعليمي عن تكلفة الاستحواذ بأسلوب Glass Cine.', tags:['ريلز','محتوى تعليمي'] },
+  { id:'zaher-rest', cat:'social', client:'مطعم زاهر للمشويات', title:'تصاميم أكل وعروض', img:'zaher-rest.jpg', text:'سلسلة بوستات للمنيو والعروض بتصوير أكل يفتح النفس.', tags:['تصميم','سوشيال','عروض'] },
+  { id:'lp-anim', cat:'video', client:"Let's Play Academy", title:'أنيميشن ترويجي 20 ثانية', video:'lp-anim', text:'إعلان أنيميشن لحجز الماتشات من التطبيق.', tags:['أنيميشن','إعلان'] },
+  { id:'honey', cat:'brand', client:'Organic Honey House', title:'هوية لبراند عسل عضوي فاخر', img:'honey.jpg', text:'هوية بصرية وتغليف بيميّز البراند في سوق مزدحم، ويبرز جودة المنتج ومصدره الطبيعي.', tags:['هوية بصرية','تغليف','محتوى'] },
+  { id:'office', cat:'video', client:'اسكتش', title:'Office Interview Skit', video:'office', text:'اسكتش تمثيلي قصير بأسلوب كوميدي.', tags:['كتابة سكريبت','إخراج'] },
+  { id:'egyptsat', cat:'social', client:'Egypt Sat Telecom', title:'محتوى لشركة اتصالات بالأقمار الصناعية', img:'egyptsat.jpg', text:'محتوى بيبسّط الخدمات التقنية ويبرز قيمتها للشركات والقطاع الصناعي، بدل ما يتكلم عن المواصفات بس.', tags:['محتوى','هوية رقمية','تصميم'] },
+  { id:'sketch', cat:'video', client:'اسكتش إعلاني', title:'Fair Questions Sketch', video:'sketch', text:'اسكتش إعلاني مبني على قصة وتشويق.', tags:['سكريبت','إخراج','ستوري بورد'] },
+  { id:'asam', cat:'social', client:'أسام للخدمات المالية', title:'حملات تحويلات مالية للأردن والعراق', img:'asam.jpg', text:'محتوى وحملات بتبسّط الخدمات المالية وبتبني ثقة العملاء في التحويلات.', tags:['حملات','تصميم','محتوى'] },
+  { id:'lp-collage', cat:'video', client:"Let's Play Academy", title:'إعلان كولاج 20 ثانية', video:'lp-collage', text:'إعلان سريع بأسلوب الكولاج لصفحات الأكاديمية.', tags:['إعلان','مونتاج'] },
+  { id:'innovate', cat:'social', client:'Innovate Egypt', title:'محتوى لشركة حلول صناعية', img:'innovate.jpg', text:'خطة محتوى وتصاميم بتقدم المعلومة الفنية بأسلوب بسيط وجذاب.', tags:['خطة محتوى','تصميم'] },
+  { id:'cpa-motion', cat:'video', client:'محتوى تعليمي', title:'Cost Per Action', video:'cpa-motion', text:'ريل تعليمي موشن جرافيك عن تكلفة الإجراء.', tags:['موشن جرافيك','ريلز'] },
+  { id:'sol', cat:'brand', client:'سول لطب الأسنان', title:'هوية بصرية كاملة لعيادة أسنان', img:'sol.jpg',
+    text:'لوجو بخط عربي ناعم بيطمّن المريض، ونظام ألوان وخطوط، وروشتات، وقوالب سوشيال. والتاجلاين: «اطمّن، إحنا معاك خطوة بخطوة».', tags:['لوجو','دليل الهوية','مطبوعات','قوالب سوشيال'] },
+  { id:'kemet', cat:'brand', client:'Kemet', title:'هوية وتصوير منتجات لأجهزة تبريد', img:'kemet.jpg', text:'حوّلنا لوجو مرسوم باليد لعلامة نضيفة، وطبقناها على المنتج والتصوير الإعلاني.', tags:['لوجو','تصوير منتجات بالذكاء الاصطناعي'] },
+  { id:'tiryaq', cat:'social', client:'ترياق · السعودية', title:'كاروسيلات وبريفات لشركة حلول رقمية', img:'tiryaq.jpg', text:'محتوى تعليمي بيشرح التحول الرقمي وبرمجة المواقع والتسويق لأصحاب البيزنس في السعودية.', tags:['كاروسيل','محتوى تعليمي','تصميم'] },
+  { id:'zinteriors', cat:'social', client:'Z Interiors · تركيا', title:'إعلانات Lead Generation لشركة تصميم داخلي', img:'zinteriors.jpg', text:'إعلانات إنستجرام باللغة التركية بتصوير بالذكاء الاصطناعي، معمولة عشان تجيب عملاء محتملين.', tags:['إعلانات ميتا','تصوير AI','كوبي تركي'] },
+  { id:'aaref', cat:'social', client:'عارف', title:'فوتو سيشن ستريت وير بالذكاء الاصطناعي', img:'aaref.jpg', text:'حملة تصوير لبراند ملابس، معمولة بالكامل بالذكاء الاصطناعي، بشخصيات ثابتة في كل الصور.', tags:['تصوير AI','حملة أزياء'] },
+  { id:'hadeer', cat:'social', client:'مكتب هدير العالم', title:'حملات تأشيرات العمل للسعودية', img:'hadeer.jpg', text:'بوستات وكاروسيلات بتخاطب أصحاب المهن، وكل بوست بيكلم مهنة بعينها.', tags:['حملات','كاروسيل','تصميم'] },
+  { id:'herzallah', cat:'social', client:'حرز الله للخدمات المالية', title:'تصاميم سوشيال لخدمات التحويل', img:'herzallah.jpg', text:'بوستات لخدمات إرسال واستقبال الأموال من وإلى مصر وتركيا.', tags:['تصميم','سوشيال'] }
+ ];
+ const catName = { video:'فيديو وموشن', social:'سوشيال ميديا', brand:'هوية وبراندنج' };
+ const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;' }[c]));
+ const grid = document.getElementById('grid');
+ grid.innerHTML = works.map(w => `<button type="button" class="card" data-id="${w.id}" data-cat="${w.cat}">
+  <div class="m"><img src="${W}${w.video ? w.video + '.jpg' : w.img}" alt="${esc(w.title)}، ${esc(w.client)}" loading="lazy">${w.video ? `<video muted loop playsinline preload="none" data-src="${W}${w.video}.mp4"></video><span class="play" aria-hidden="true"></span>` : ''}</div>
+  <div class="t"><small>${esc(catName[w.cat])}</small><b>${esc(w.client)}</b><span>${esc(w.title)}</span></div></button>`).join('');
+
+ for (const b of document.querySelectorAll('.chips button')) b.addEventListener('click', () => {
+  for (const o of document.querySelectorAll('.chips button')) o.setAttribute('aria-pressed', String(o === b));
+  for (const c of grid.children) c.hidden = b.dataset.f !== 'all' && c.dataset.cat !== b.dataset.f;
+ });
+
+ const hoverable = matchMedia('(hover: hover) and (pointer: fine)').matches;
+ for (const c of grid.querySelectorAll('.card')) {
+  const v = c.querySelector('video');
+  if (!v || !hoverable) continue;
+  c.addEventListener('pointerenter', () => { if (!v.src) v.src = v.dataset.src; v.play().then(() => c.classList.add('playing')).catch(() => {}); });
+  c.addEventListener('pointerleave', () => { v.pause(); c.classList.remove('playing'); });
+ }
+
+ const lb = document.getElementById('lb'), lbMedia = document.getElementById('lbMedia');
+ const closeLb = () => { lbMedia.innerHTML = ''; if (lb.open) lb.close(); };
+ grid.addEventListener('click', e => {
+  const c = e.target.closest('.card'); if (!c) return;
+  const w = works.find(x => x.id === c.dataset.id);
+  lbMedia.innerHTML = w.video
+   ? `<video src="${W}${w.video}.mp4" poster="${W}${w.video}.jpg" controls autoplay playsinline></video>`
+   : `<img src="${W}${w.img}" alt="${esc(w.title)}">`;
+  document.getElementById('lbClient').textContent = w.client;
+  document.getElementById('lbTitle').textContent = w.title;
+  document.getElementById('lbText').textContent = w.text;
+  document.getElementById('lbStat').textContent = w.stat || '';
+  document.getElementById('lbTags').innerHTML = w.tags.map(t => `<li>${esc(t)}</li>`).join('');
+  if (lb.showModal) lb.showModal(); else lb.setAttribute('open', '');
+ });
+ document.getElementById('lbClose').addEventListener('click', closeLb);
+ lb.addEventListener('click', e => { if (e.target === lb) closeLb(); });
+ lb.addEventListener('close', () => { lbMedia.innerHTML = ''; });
+
+ const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+ const fine = matchMedia('(pointer: fine)').matches;
+ if (still) for (const v of document.querySelectorAll('video')) { v.removeAttribute('autoplay'); v.pause(); }
+
+ /* reveal on scroll (content stays visible if JS or the observer is missing) */
+ if (!still && 'IntersectionObserver' in window) {
+  document.documentElement.classList.add('js');
+  const items = document.querySelectorAll('section h2, section .lead, .about img, .quote, .values div, .svc article, .why div, .pk article, .card, .deliv li, .mosaic img, .cta .btn');
+  items.forEach((el, i) => { el.classList.add('rv'); el.style.setProperty('--d', (i % 3) * 0.12 + 's'); });
+  document.querySelectorAll('.steps li').forEach((li, i) => li.style.setProperty('--i', i));
+  const revealObs = new IntersectionObserver(es => es.forEach(e => {
+   if (e.isIntersecting) { e.target.classList.add('in'); revealObs.unobserve(e.target); }
+  }), { threshold: 0.15, rootMargin: '0px 0px -40px 0px' });
+  items.forEach(el => revealObs.observe(el));
+  revealObs.observe(document.querySelector('.steps'));
+ }
+
+ /* 3D tilt: hero stage and service cards follow the pointer */
+ const tilt = (el, max) => {
+  el.addEventListener('animationend', () => { el.style.animation = 'none'; });
+  el.addEventListener('pointermove', e => {
+   el.style.animation = 'none'; el.style.transition = 'transform .15s ease-out, border-color .2s';
+   const r = el.getBoundingClientRect();
+   const x = (e.clientX - r.left) / r.width - 0.5, y = (e.clientY - r.top) / r.height - 0.5;
+   el.style.transform = `perspective(900px) rotateY(${x * max}deg) rotateX(${-y * max}deg) translateZ(10px)`;
+  });
+  el.addEventListener('pointerleave', () => { el.style.transform = ''; });
+ };
+ if (fine && !still) {
+  tilt(document.querySelector('.stage'), 14);
+  document.querySelectorAll('.svc article').forEach(a => tilt(a, 10));
+ }
+
+ /* live fog: domain-warped noise lit from a spotlight above, drifts like cloud and swells like sea */
+ const cv = document.getElementById('scene');
+ const gl = cv.getContext('webgl', { antialias: false, premultipliedAlpha: false });
+ if (gl) {
+  const vs = 'attribute vec2 p;void main(){gl_Position=vec4(p,0.,1.);}';
+  const fs = `precision mediump float;
+uniform vec2 R;uniform float T;uniform vec2 M;
+float h(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453);}
+float n(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);
+ return mix(mix(h(i),h(i+vec2(1,0)),f.x),mix(h(i+vec2(0,1)),h(i+vec2(1,1)),f.x),f.y);}
+float fbm(vec2 p){float v=0.,a=.5;mat2 m=mat2(1.6,1.2,-1.2,1.6);
+ for(int i=0;i<6;i++){v+=a*n(p);p=m*p;a*=.5;}return v;}
+void main(){
+ vec2 uv=gl_FragCoord.xy/R;vec2 p=uv*vec2(R.x/R.y,1.)*2.2;
+ float t=T*.045;
+ vec2 q=vec2(fbm(p+vec2(t,-t*.3)),fbm(p+vec2(5.2,1.3)-t*.5));
+ vec2 r=vec2(fbm(p+3.*q+vec2(1.7,9.2)+t*.8),fbm(p+3.*q+vec2(8.3,2.8)-t*.6));
+ float f=fbm(p+2.5*r);
+ float swell=sin(p.x*1.3+T*.35+f*3.)*.5+.5;
+ float fog=smoothstep(.25,.95,f)*(.55+.45*swell);
+ fog*=smoothstep(1.05,.15,uv.y)*.85+.15;
+ vec2 lp=vec2(.5+(M.x-.5)*.25,1.08);
+ float d=abs(uv.x-lp.x+(lp.y-uv.y)*(M.x-.5)*.2);
+ float cone=smoothstep(.42*(1.15-uv.y),0.,d)*smoothstep(-.1,.9,uv.y);
+ vec3 deep=vec3(.043,.122,.082);
+ vec3 mist=vec3(.16,.33,.21);
+ vec3 lit=vec3(.80,.95,.72);
+ vec3 c=deep+mist*fog*.9;
+ c+=lit*fog*cone*.75+lit*cone*.06;
+ c*=1.-.35*length(uv-vec2(.5,.55));
+ gl_FragColor=vec4(c,1.);
+}`;
+  const mk = (type, src) => { const s = gl.createShader(type); gl.shaderSource(s, src); gl.compileShader(s); return s; };
+  const pr = gl.createProgram();
+  gl.attachShader(pr, mk(gl.VERTEX_SHADER, vs)); gl.attachShader(pr, mk(gl.FRAGMENT_SHADER, fs));
+  gl.linkProgram(pr);
+  if (gl.getProgramParameter(pr, gl.LINK_STATUS)) {
+   gl.useProgram(pr);
+   gl.bindBuffer(gl.ARRAY_BUFFER, gl.createBuffer());
+   gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1,-1,1,-1,-1,1,1,1]), gl.STATIC_DRAW);
+   const loc = gl.getAttribLocation(pr, 'p');
+   gl.enableVertexAttribArray(loc); gl.vertexAttribPointer(loc, 2, gl.FLOAT, false, 0, 0);
+   const uR = gl.getUniformLocation(pr, 'R'), uT = gl.getUniformLocation(pr, 'T'), uM = gl.getUniformLocation(pr, 'M');
+   const mouse = [0.5, 0.5], target = [0.5, 0.5];
+   const hero = document.getElementById('top');
+   hero.addEventListener('pointermove', e => { const r = hero.getBoundingClientRect(); target[0] = (e.clientX - r.left) / r.width; target[1] = (e.clientY - r.top) / r.height; });
+   const size = () => { const k = Math.min(devicePixelRatio || 1, 1.5) * 0.6; cv.width = Math.max(1, cv.clientWidth * k | 0); cv.height = Math.max(1, cv.clientHeight * k | 0); gl.viewport(0, 0, cv.width, cv.height); };
+   const sceneRO = new ResizeObserver(size); sceneRO.observe(cv); size();
+   let visible = true;
+   const sceneIO = new IntersectionObserver(es => { visible = es[0].isIntersecting; }); sceneIO.observe(cv);
+   const t0 = performance.now() - 20000;
+   const frame = now => {
+    if (visible) {
+     mouse[0] += (target[0] - mouse[0]) * 0.04; mouse[1] += (target[1] - mouse[1]) * 0.04;
+     gl.uniform2f(uR, cv.width, cv.height); gl.uniform1f(uT, (now - t0) / 1000); gl.uniform2f(uM, mouse[0], mouse[1]);
+     gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
+    }
+    if (!still) requestAnimationFrame(frame);
+   };
+   requestAnimationFrame(frame);
+  }
+ }
+}
+</script>
+</body>
+</html>
