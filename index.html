@@ -51,7 +51,35 @@ svg.i{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke
 #hero video{width:100%;height:100%;object-fit:cover;display:block}
 #hero .lay{font-size:calc(130 * var(--u));white-space:nowrap;color:transparent;-webkit-text-stroke:1.5px rgba(243,238,226,.35);direction:ltr;margin:0;transform:translate(-50%,-50%)}
 #hero .lay.fill{color:var(--ink);-webkit-text-stroke:0;font-size:calc(46 * var(--u))}
-.cue{position:absolute;bottom:4vh;left:50%;width:28px;height:46px;margin-left:-14px;border:2px solid var(--soft);border-radius:16px}
+/* scroll guide */
+#hint{position:fixed;left:50%;bottom:calc(3vh + env(safe-area-inset-bottom));z-index:35;display:grid;justify-items:center;gap:6px;transform:translateX(-50%);transition:opacity .5s,transform .5s;pointer-events:none}
+#hint.gone{opacity:0;transform:translate(-50%,30px)}
+#hint .rt{position:relative;width:112px;height:112px;display:grid;place-items:center}
+#hint .rt svg.ring{position:absolute;inset:0;width:100%;height:100%;animation:spin 12s linear infinite}
+#hint .rt svg.ring{direction:ltr;overflow:visible}#hint .rt text{font:700 10px "Baloo Bhaijaan 2",sans-serif;letter-spacing:2.6px;fill:var(--leaf);direction:ltr;unicode-bidi:bidi-override}
+@keyframes spin{to{transform:rotate(360deg)}}
+.mouse{width:30px;height:48px;border:2.5px solid var(--ink);border-radius:16px;position:relative}
+.mouse::after{content:"";position:absolute;left:50%;top:8px;width:4px;height:10px;margin-left:-2px;border-radius:2px;background:var(--leaf);animation:wheel 1.4s infinite}
+@keyframes wheel{to{transform:translateY(16px);opacity:0}}
+.phone{width:34px;height:56px;border:2.5px solid var(--ink);border-radius:9px;position:relative;overflow:hidden}
+.phone::after{content:"";position:absolute;left:50%;width:14px;height:14px;margin-left:-7px;border-radius:50%;background:var(--leaf);box-shadow:0 0 12px var(--leaf);animation:swipe 1.5s cubic-bezier(.5,0,.3,1) infinite}
+@keyframes swipe{0%{top:70%;opacity:0}20%{opacity:1}100%{top:5%;opacity:0}}
+#hint b{font:800 22px "Baloo Bhaijaan 2",sans-serif;color:var(--ink);text-shadow:0 2px 14px #000;animation:bob 1.4s ease-in-out infinite alternate}
+@keyframes bob{to{transform:translateY(5px)}}
+#hero .pin.tease>.w3{animation:tease 1.6s cubic-bezier(.3,0,.2,1) 2}
+@keyframes tease{40%{margin-top:-46px}70%{margin-top:6px}}
+/* chapters */
+#rail{position:fixed;left:18px;top:50%;transform:translateY(-50%);z-index:30;display:grid;gap:12px}
+#rail a{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--soft);font-size:13px;direction:ltr}
+#rail i{width:9px;height:9px;border-radius:50%;background:var(--line);transition:all .3s;flex:none}
+#rail span{opacity:0;transform:translateX(-6px);transition:all .3s;white-space:nowrap;background:rgba(11,31,21,.85);padding:2px 10px;border-radius:999px}
+#rail a:hover span,#rail a.on span{opacity:1;transform:none}
+#rail a.on i{background:var(--leaf);box-shadow:0 0 0 4px rgba(124,196,67,.25);transform:scale(1.3)}
+#rail a.on{color:var(--ink)}
+#chap{position:fixed;right:max(4vw,16px);bottom:calc(3vh + env(safe-area-inset-bottom));z-index:30;display:flex;align-items:baseline;gap:8px;padding:6px 14px;border-radius:999px;background:rgba(11,31,21,.8);border:1px solid var(--line);font-size:14px}
+#chap b{font:800 18px "Baloo Bhaijaan 2",sans-serif;color:var(--leaf);direction:ltr}
+@media(max-width:700px){#rail{display:none}#hint .rt{width:96px;height:96px}}
+@media(prefers-reduced-motion:reduce){#hint .rt svg.ring,.mouse::after,.phone::after,#hint b{animation:none!important}}.cue{display:none;position:absolute;bottom:4vh;left:50%;width:28px;height:46px;margin-left:-14px;border:2px solid var(--soft);border-radius:16px}
 .cue::after{content:"";position:absolute;left:50%;top:8px;width:4px;height:10px;margin-left:-2px;border-radius:2px;background:var(--leaf);animation:cue 1.6s infinite}
 @keyframes cue{to{transform:translateY(16px);opacity:0}}
 
@@ -212,7 +240,15 @@ dialog#lb[open]{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr)
  <a class="txt" href="classic.html">النسخة المكتوبة</a>
  <a class="pill js-wa" href="#call"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11.5a8.5 8.5 0 0 1-12.6 7.4L3 20l1.2-4.2A8.5 8.5 0 1 1 20 11.5z"/><path d="M9 8.5c0 3.5 3 6.5 6.5 6.5l1-1.5-2-1-1 1c-1-.5-2.5-2-3-3l1-1-1-2z"/></svg>كلّمنا</a>
 </nav>
-<noscript><p style="padding:90px 20px 0;text-align:center">الموقع ده تجربة بتتحرك مع السكرول. <a href="classic.html">افتح النسخة المكتوبة</a>.</p></noscript>
+<div id="hint" aria-hidden="true">
+ <div class="rt">
+  <svg class="ring" viewBox="0 0 120 120"><defs><path id="cp" d="M60,60 m-48,0 a48,48 0 1,1 96,0 a48,48 0 1,1 -96,0"/></defs><text><textPath href="#cp">SCROLL • BTC • SCROLL • BTC • SCROLL • BTC •</textPath></text></svg>
+  <span class="dev"></span>
+ </div>
+ <b>انزل</b>
+</div>
+<nav id="rail" aria-label="أقسام الموقع"></nav>
+<p id="chap" aria-live="polite"><b>01</b><span>البداية</span></p><noscript><p style="padding:90px 20px 0;text-align:center">الموقع ده تجربة بتتحرك مع السكرول. <a href="classic.html">افتح النسخة المكتوبة</a>.</p></noscript>
 
 <main>
 <!-- 1 hero -->
@@ -686,7 +722,28 @@ document.querySelectorAll('.pk .fl').forEach(b => b.addEventListener('click', ()
 
 /* --- the loop: each pinned scene gets its scroll progress --- */
 const scenes = [['hero', hero], ['noise', noise], ['box', box], ['road', road], ['me', me], ['work', work], ['brand', brand]].map(([id, f]) => ({ el: $(id), f }));
-const clientsSec = $('clients'), bar = $('bar');
+/* scroll guide + chapters */
+const hint = $('hint'), dev = hint.querySelector('.dev'), heroPin = document.querySelector('#hero .pin');
+dev.className = lite ? 'phone' : 'mouse';
+hint.querySelector('b').textContent = lite ? 'اسحب لفوق' : 'انزل';
+const chapters = [['hero','البداية'],['noise','الفكرة'],['box','خدماتنا'],['road','بنشتغل إزاي'],['me','مين ورا BTC'],['work','أعمالنا'],['brand','الهوية البصرية'],['num','أرقام'],['clients','عملاؤنا'],['pk','الباقات'],['call','كلّمنا']];
+const rail = $('rail'), chapB = document.querySelector('#chap b'), chapS = document.querySelector('#chap span');
+rail.innerHTML = chapters.map(([id, n], i) => `<a href="#${id}" data-id="${id}"><i></i><span>${String(i + 1).padStart(2, '0')} ${n}</span></a>`).join('');
+const railA = [...rail.children];
+let idle = 0, cur = -1, lastY = scrollY;
+setTimeout(() => { if (scrollY < 10 && !still) heroPin.classList.add('tease'); }, 2600);
+heroPin.addEventListener('animationend', () => heroPin.classList.remove('tease'));
+const guide = () => {
+ const mid = innerHeight / 2;
+ let k = 0;
+ chapters.forEach(([id], i) => { const r = $(id).getBoundingClientRect(); if (r.top <= mid) k = i; });
+ if (k !== cur) { cur = k; railA.forEach((a, i) => a.classList.toggle('on', i === k)); chapB.textContent = String(k + 1).padStart(2, '0'); chapS.textContent = chapters[k][1]; }
+ if (Math.abs(scrollY - lastY) > 2) { idle = performance.now(); lastY = scrollY; }
+ const atEnd = scrollY > document.documentElement.scrollHeight - innerHeight * 1.6;
+ const show = !atEnd && (scrollY < 60 || performance.now() - idle > 4500);
+ hint.classList.toggle('gone', !show);
+};
+idle = performance.now();const clientsSec = $('clients'), bar = $('bar');
 const prog = el => { const r = el.getBoundingClientRect(), tot = r.height - innerHeight; return { p: tot > 0 ? cl(-r.top / tot) : 0, on: r.bottom > -50 && r.top < innerHeight + 50 }; };
 const t0 = performance.now();
 const frame = now => {
@@ -694,6 +751,7 @@ const frame = now => {
  px += (tpx - px) * .06; py += (tpy - py) * .06;
  for (const s of scenes) { const { p, on } = prog(s.el); if (s.on !== on) { s.on = on; s.el.classList.toggle('off', !on); } if (on) s.f(p, t); }
  const r = clientsSec.getBoundingClientRect(); if (r.bottom > 0 && r.top < innerHeight) sphere(still ? 0 : t);
+ guide();
  bar.style.transform = `scaleX(${cl(scrollY / (document.documentElement.scrollHeight - innerHeight))})`;
  requestAnimationFrame(frame);
 };
