@@ -811,7 +811,7 @@ const guide = () => {
  const atEnd = scrollY > document.documentElement.scrollHeight - innerHeight * 1.6;
  const show = !atEnd && (scrollY < 60 || performance.now() - idle > 4500);
  hint.classList.toggle('gone', !show);
- chapEl.classList.toggle('gone', footEl.getBoundingClientRect().top < innerHeight);
+ chapEl.classList.toggle('gone', chapters[k][0] === 'lead' || footEl.getBoundingClientRect().top < innerHeight);
 };
 idle = performance.now();const clientsSec = $('clients'), bar = $('bar');
 const prog = el => { const r = el.getBoundingClientRect(), tot = r.height - innerHeight; return { p: tot > 0 ? cl(-r.top / tot) : 0, on: r.bottom > -50 && r.top < innerHeight + 50 }; };
