@@ -227,6 +227,18 @@ svg.i{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke
 .soc a{width:56px;height:56px;border-radius:50%;display:grid;place-items:center;border:1px solid var(--line);background:rgba(11,31,21,.7);transition:border-color .2s,transform .2s}
 .soc a:hover{border-color:var(--leaf);transform:translateY(-3px)}
 .soc svg{width:26px;height:26px}
+#lead{min-height:100svh;display:grid;align-content:center;justify-items:center;gap:26px;padding:110px 16px 60px}
+#lead h2{font-size:clamp(38px,6vw,78px);line-height:1.15;margin:0;text-align:center}
+#lead>p{margin:0;max-width:34ch;text-align:center;color:var(--soft)}
+#lf{position:relative;width:min(440px,100%);display:grid;gap:16px}
+#lf label{display:grid;gap:6px;font-weight:500}
+#lf input{font:inherit;color:var(--ink);background:rgba(11,31,21,.85);border:1px solid #4d7a62;border-radius:14px;min-height:52px;padding:0 16px;width:100%}
+#lf input[dir=ltr]{text-align:right}
+#lf .hp{position:absolute;width:1px;height:1px;min-height:0;padding:0;border:0;opacity:0;pointer-events:none;clip-path:inset(50%)}
+#lf button{border:0;cursor:pointer;justify-content:center;min-height:54px;font-size:17px;animation:none}
+#lf button:disabled{opacity:.6;cursor:wait}
+#lf small{color:var(--soft);font-size:13px;text-align:center}
+#lfM{margin:0;text-align:center;font-weight:700}#lfM:empty{display:none}
 #call{scroll-margin-top:0;padding-top:110px!important;min-height:calc(100svh - 60px)}
 footer{padding:26px max(5vw,16px);display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-between;color:var(--soft);font-size:14px;border-top:1px solid var(--line);background:rgba(7,21,14,.9)}
 footer a{text-decoration:none}
@@ -408,7 +420,22 @@ dialog#lb[open]{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr)
  </div>
 </section>
 
-<!-- 11 call -->
+<!-- 11 portfolio lead form -->
+<section id="lead" aria-labelledby="h-lead">
+ <h2 class="dsp" id="h-lead">شوف شغلنا كله</h2>
+ <p>سيب بياناتك ونبعتلك فولدر الفيديوهات: AI، وموشن، وكرتون، وتصوير حقيقي.</p>
+ <form id="lf">
+  <label>الاسم<input name="name" autocomplete="name" maxlength="60" required></label>
+  <label>رقم الواتساب<input name="phone" type="tel" inputmode="tel" autocomplete="tel" dir="ltr" maxlength="22" required></label>
+  <label id="lfE">الإيميل<input name="email" type="email" autocomplete="email" dir="ltr" maxlength="120" required></label>
+  <input class="hp" name="site" tabindex="-1" autocomplete="off" aria-hidden="true">
+  <button class="pill" type="submit">ابعتولي البورتفوليو</button>
+  <small>هنستخدم بياناتك عشان نبعتلك البورتفوليو ونتواصل معاك بخصوص شغلك بس.</small>
+  <p id="lfM" role="status"></p>
+ </form>
+</section>
+
+<!-- 12 call -->
 <section id="call" aria-labelledby="h-call">
  <h2 class="dsp" id="h-call">يلا نبدأ</h2>
  <a class="big js-wa" href="#call" aria-label="كلّمنا على واتساب 01156733862"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11.5a8.5 8.5 0 0 1-12.6 7.4L3 20l1.2-4.2A8.5 8.5 0 1 1 20 11.5z"/><path d="M9 8.5c0 3.5 3 6.5 6.5 6.5l1-1.5-2-1-1 1c-1-.5-2.5-2-3-3l1-1-1-2z"/></svg></a>
@@ -450,6 +477,26 @@ for (const a of document.querySelectorAll('.js-wa')) {
  a.href = 'https://wa.me/' + WA + '?text=' + encodeURIComponent(a.dataset.msg || 'أهلًا، عايز أعرف أكتر عن خدمات BTC');
  a.target = '_blank'; a.rel = 'noopener';
 }
+
+/* portfolio form: LEAD_URL is the Google Apps Script web app; while empty, the form opens WhatsApp instead */
+const LEAD_URL = '';
+const lf = $('lf'), lfM = $('lfM'), lfB = lf.querySelector('button');
+if (!LEAD_URL) { $('lfE').hidden = true; $('lfE').style.display = 'none'; lf.email.required = false; }
+const digits = v => v.replace(/[٠-٩]/g, d => '٠١٢٣٤٥٦٧٨٩'.indexOf(d)).replace(/[۰-۹]/g, d => '۰۱۲۳۴۵۶۷۸۹'.indexOf(d)).replace(/[^\d+]/g, '');
+lf.phone.addEventListener('input', () => lf.phone.setCustomValidity(''));
+lf.addEventListener('submit', async e => {
+ e.preventDefault();
+ const phone = digits(lf.phone.value), name = lf.elements.name.value.trim();
+ if (!/^\+?\d{8,15}$/.test(phone)) { lf.phone.setCustomValidity('اكتب رقم صحيح، مثال: 01012345678'); lf.phone.reportValidity(); return; }
+ if (!LEAD_URL) { open('https://wa.me/' + WA + '?text=' + encodeURIComponent(`أهلًا، أنا ${name}، عايز أشوف بورتفوليو BTC. رقمي: ${phone}`), '_blank', 'noopener'); return; }
+ lfB.disabled = true; lfM.textContent = 'بنبعت…';
+ try {
+  const q = await fetch(LEAD_URL, { method: 'POST', body: JSON.stringify({ name, phone, email: lf.email.value.trim(), site: lf.site.value }) });
+  if (!(await q.json()).ok) throw 0;
+  lf.reset(); lfM.textContent = 'وصلك إيميل فيه البورتفوليو. لو مش لاقيه، بص في الـ Spam.';
+ } catch { lfM.textContent = 'الإرسال ما نجحش. جرّب تاني أو كلّمنا على واتساب.'; }
+ lfB.disabled = false;
+});
 
 /* icons */
 const I = {
@@ -747,7 +794,7 @@ const scenes = [['hero', hero], ['noise', noise], ['box', box], ['road', road], 
 const hint = $('hint'), dev = hint.querySelector('.dev'), heroPin = document.querySelector('#hero .pin');
 dev.className = lite ? 'phone' : 'mouse';
 hint.querySelector('b').textContent = lite ? 'اسحب لفوق' : 'انزل';
-const chapters = [['hero','البداية'],['noise','الفكرة'],['box','خدماتنا'],['road','بنشتغل إزاي'],['me','مين ورا BTC'],['work','أعمالنا'],['brand','الهوية البصرية'],['num','أرقام'],['clients','عملاؤنا'],['pk','الباقات'],['call','كلّمنا']];
+const chapters = [['hero','البداية'],['noise','الفكرة'],['box','خدماتنا'],['road','بنشتغل إزاي'],['me','مين ورا BTC'],['work','أعمالنا'],['brand','الهوية البصرية'],['num','أرقام'],['clients','عملاؤنا'],['pk','الباقات'],['lead','البورتفوليو'],['call','كلّمنا']];
 const chapEl = $('chap'), footEl = document.querySelector('footer');
 const rail = $('rail'), chapB = document.querySelector('#chap b'), chapS = document.querySelector('#chap span');
 rail.innerHTML = chapters.map(([id, n], i) => `<a href="#${id}" data-id="${id}"><i></i><span>${String(i + 1).padStart(2, '0')} ${n}</span></a>`).join('');
