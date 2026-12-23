@@ -6,6 +6,19 @@
 <title>BTC Behind The Content</title>
 <meta name="description" content="BTC وكالة محتوى وتسويق في الزقازيق: استراتيجية، وسوشيال ميديا، وإنتاج محتوى، وإعلانات ميتا، وهوية بصرية، ومحتوى بالذكاء الاصطناعي.">
 <meta name="claude:search" content="موقع تجربة بصرية ثلاثية الأبعاد لوكالة محتوى وتسويق عربية، أخضر داكن وضباب متحرك. مشاهد بتتحرك مع السكرول: سحابة بوستات بتترتب، وعلبة بتتفتح وتطلع منها الخدمات، وطريق لخطوات الشغل، وقسم عن المؤسس بصوره وقبل وبعد، ونفق أعمال، وهوية بتتفكك لطبقات. Immersive 3D scroll storytelling agency site.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="BTC">
+<meta property="og:locale" content="ar_EG">
+<meta property="og:title" content="BTC | Behind The Content">
+<meta property="og:description" content="وكالة محتوى وتسويق في الزقازيق: استراتيجية، وسوشيال ميديا، وإنتاج محتوى، وإعلانات ميتا، وهوية بصرية.">
+<meta property="og:url" content="https://amralawdy08.github.io/btc-website/">
+<meta property="og:image" content="https://amralawdy08.github.io/btc-website/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="لوجو BTC، وكالة محتوى وتسويق في الزقازيق">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" sizes="64x64" href="img/favicon.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Baloo+Bhaijaan+2:wght@600;800&family=IBM+Plex+Sans+Arabic:wght@400;500;700&display=swap" rel="stylesheet">
@@ -50,7 +63,14 @@ svg.i{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke
 #hero .card{width:calc(360 * var(--u));aspect-ratio:4/5;margin:calc(-225 * var(--u)) 0 0 calc(-180 * var(--u));border-radius:28px;overflow:hidden;box-shadow:0 40px 90px -30px #000,0 0 0 1px rgba(124,196,67,.25)}
 #hero video{width:100%;height:100%;object-fit:cover;display:block}
 #hero .lay{font-size:calc(130 * var(--u));white-space:nowrap;color:transparent;-webkit-text-stroke:1.5px rgba(243,238,226,.35);direction:ltr;margin:0;transform:translate(-50%,-50%)}
-#hero .lay.fill{color:var(--ink);-webkit-text-stroke:0;font-size:calc(46 * var(--u))}
+#hero .hcap{position:absolute;z-index:2;margin:0;display:grid;gap:14px;inset-inline-start:max(8vw,40px);top:50%;width:42vw;transform:translateY(-50%);font-weight:500}
+#hero .hcap .h-en{direction:ltr;text-align:right;font-size:clamp(44px,6.4vw,104px);color:var(--ink)}
+#hero .hcap .h-ar{font-size:clamp(19px,1.9vw,30px);line-height:1.5;color:var(--leaf);font-weight:700}
+#heroW{left:31%}
+@media(min-width:900px){#hero .lay{display:none}}
+@media(max-width:899px){#heroW{left:50%;top:39%}#hero .card{scale:.86}
+ #hero .hcap{inset-inline:16px;width:auto;top:auto;bottom:calc(3vh + 150px + env(safe-area-inset-bottom));transform:none;gap:4px;text-align:center}
+ #hero .hcap .h-en{text-align:center;font-size:clamp(28px,8.6vw,56px)}#hero .hcap .h-ar{font-size:clamp(16px,4.6vw,24px)}}
 /* scroll guide */
 #hint{position:fixed;left:50%;bottom:calc(3vh + env(safe-area-inset-bottom));z-index:35;display:grid;justify-items:center;gap:6px;transform:translateX(-50%);transition:opacity .5s,transform .5s;pointer-events:none}
 #hint.gone{opacity:0;transform:translate(-50%,30px)}
@@ -77,6 +97,7 @@ svg.i{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke
 #rail a.on i{background:var(--leaf);box-shadow:0 0 0 4px rgba(124,196,67,.25);transform:scale(1.3)}
 #rail a.on{color:var(--ink)}
 #chap{position:fixed;right:max(4vw,16px);bottom:calc(3vh + env(safe-area-inset-bottom));z-index:30;display:flex;align-items:baseline;gap:8px;padding:6px 14px;border-radius:999px;background:rgba(11,31,21,.8);border:1px solid var(--line);font-size:14px}
+#chap{transition:opacity .3s}#chap.gone{opacity:0;pointer-events:none}
 #chap b{font:800 18px "Baloo Bhaijaan 2",sans-serif;color:var(--leaf);direction:ltr}
 @media(max-width:700px){#rail{display:none}#hint .rt{width:96px;height:96px}}
 @media(prefers-reduced-motion:reduce){#hint .rt svg.ring,.mouse::after,.phone::after,#hint b{animation:none!important}}.cue{display:none;position:absolute;bottom:4vh;left:50%;width:28px;height:46px;margin-left:-14px;border:2px solid var(--soft);border-radius:16px}
@@ -206,6 +227,7 @@ svg.i{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke
 .soc a{width:56px;height:56px;border-radius:50%;display:grid;place-items:center;border:1px solid var(--line);background:rgba(11,31,21,.7);transition:border-color .2s,transform .2s}
 .soc a:hover{border-color:var(--leaf);transform:translateY(-3px)}
 .soc svg{width:26px;height:26px}
+#call{scroll-margin-top:0;padding-top:110px!important;min-height:calc(100svh - 60px)}
 footer{padding:26px max(5vw,16px);display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-between;color:var(--soft);font-size:14px;border-top:1px solid var(--line);background:rgba(7,21,14,.9)}
 footer a{text-decoration:none}
 
@@ -227,7 +249,7 @@ dialog#lb[open]{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr)
 .x{position:absolute;top:10px;left:10px;z-index:2;width:44px;height:44px;border-radius:50%;border:0;background:rgba(11,31,21,.8);font-size:26px;cursor:pointer}
 
 @media(max-width:900px){.nums{grid-template-columns:repeat(2,minmax(0,1fr))}.pks{grid-template-columns:minmax(0,1fr);max-width:460px;margin:auto}.pk{height:420px}}
-@media(max-width:700px){dialog#lb[open]{grid-template-columns:minmax(0,1fr)}.lbm img,.lbm video{max-height:58vh}.txt{display:none}.pill{margin-inline-start:auto}}
+@media(max-width:700px){dialog#lb[open]{grid-template-columns:minmax(0,1fr)}.lbm img,.lbm video{max-height:58vh}.txt{display:inline-flex;align-items:center;min-height:44px;font-size:13px;white-space:nowrap;border:0;text-decoration:underline;text-underline-offset:5px;text-decoration-color:var(--leaf);color:var(--ink)}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.pill,.cue::after,.big::before,.big::after,.stack i,#noise .w1.g{animation:none!important}.nm{transition:none}}
 </style>
 </head>
@@ -253,13 +275,12 @@ dialog#lb[open]{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr)
 <main>
 <!-- 1 hero -->
 <section class="sc" id="hero" style="--h:200" aria-labelledby="h-hero">
- <h1 class="sr" id="h-hero">BTC، Behind The Content: وكالة محتوى وتسويق في الزقازيق</h1>
  <div class="pin">
+  <h1 class="hcap" id="h-hero"><span class="sr">BTC، </span><span class="h-en dsp">Behind The Content</span><span class="h-ar">وكالة محتوى وتسويق في الزقازيق</span></h1>
   <div class="w3" id="heroW">
    <p class="lay dsp" data-z="-500">BEHIND</p>
    <p class="lay dsp" data-z="-250">CONTENT</p>
    <div class="card"><video src="img/logo-anim.mp4" poster="img/hero.jpg" autoplay muted loop playsinline aria-hidden="true"></video></div>
-   <p class="lay dsp fill" data-z="220">Behind The Content</p>
   </div>
   <span class="cue" aria-hidden="true"></span>
  </div>
@@ -727,6 +748,7 @@ const hint = $('hint'), dev = hint.querySelector('.dev'), heroPin = document.que
 dev.className = lite ? 'phone' : 'mouse';
 hint.querySelector('b').textContent = lite ? 'اسحب لفوق' : 'انزل';
 const chapters = [['hero','البداية'],['noise','الفكرة'],['box','خدماتنا'],['road','بنشتغل إزاي'],['me','مين ورا BTC'],['work','أعمالنا'],['brand','الهوية البصرية'],['num','أرقام'],['clients','عملاؤنا'],['pk','الباقات'],['call','كلّمنا']];
+const chapEl = $('chap'), footEl = document.querySelector('footer');
 const rail = $('rail'), chapB = document.querySelector('#chap b'), chapS = document.querySelector('#chap span');
 rail.innerHTML = chapters.map(([id, n], i) => `<a href="#${id}" data-id="${id}"><i></i><span>${String(i + 1).padStart(2, '0')} ${n}</span></a>`).join('');
 const railA = [...rail.children];
@@ -742,6 +764,7 @@ const guide = () => {
  const atEnd = scrollY > document.documentElement.scrollHeight - innerHeight * 1.6;
  const show = !atEnd && (scrollY < 60 || performance.now() - idle > 4500);
  hint.classList.toggle('gone', !show);
+ chapEl.classList.toggle('gone', footEl.getBoundingClientRect().top < innerHeight);
 };
 idle = performance.now();const clientsSec = $('clients'), bar = $('bar');
 const prog = el => { const r = el.getBoundingClientRect(), tot = r.height - innerHeight; return { p: tot > 0 ? cl(-r.top / tot) : 0, on: r.bottom > -50 && r.top < innerHeight + 50 }; };
